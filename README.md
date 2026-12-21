@@ -31,14 +31,15 @@ Ready-to-use MIT starter kit for connecting **Claude Desktop**, **Claude Code**,
 
 3. Test prompt inside Claude or Cursor:
 
-   > Use `nene-video` to call `preview_motion_storyboard` for a 10-second 60fps SaaS launch video, then generate a `kinetic_text` snippet with `generate_motion_snippet` and export it at `1080p60 MP4` or **Transparent WebM (VP9 Alpha)**.
+   > Use `nene-video` to call `preview_motion_storyboard` for a 10-second 60fps SaaS launch video, then generate a `kinetic_text` snippet with `generate_motion_snippet` and export it at `4K / 1080p60 MP4` or **Transparent WebM (VP9 Alpha)** (with **Remix Free `0 cr`** local edits).
 
 ## Verified Entry Points
 
-- [Claude Motion — 60fps Code Motion Graphics Maker, No Login, No Sub](https://nene.video/claude-motion) — Browser 60fps code-motion studio powered by Claude Opus 5.5 (`19 cr`) and Gemini 4 Neon (`9 cr`) with no Team plan required.
+- [Claude Motion — 60fps Code Motion Graphics Maker, No Login, No Sub](https://nene.video/claude-motion) — Browser 60fps code-motion studio with **4K / 1080p MP4**, **VP9 Alpha WebM**, and **Remix Free (`0 cr`)** — no Team plan required.
 - [Remotion + Claude online browser alternative](https://nene.video/remotion-claude-alternative) — Skip Node repos, Chromium installs, and FFmpeg flags.
 - [UI animation generator for app screenshots](https://nene.video/ui-animation-generator) — Animate up to 4 local PNG/JPG/WebP screenshots without uploading them.
 - [Can Claude make videos? Remote MCP setup guide](https://nene.video/can-claude-make-videos) — Full setup guide and copy-ready snippets.
+- Machine-Readable Agent Docs: [agents.md](https://nene.video/agents.md) · [skill.md](https://nene.video/skill.md) · [llms-full.txt](https://nene.video/llms-full.txt)
 - Studio Home: https://nene.video/
 - Remote MCP Endpoint: https://mcp.nene.video/mcp (`nene-video-mcp` v1.3.0, `auth: "none"`, `readOnly: true`, 5 tools)
 
@@ -48,8 +49,8 @@ Ready-to-use MIT starter kit for connecting **Claude Desktop**, **Claude Code**,
 | --- | --- | --- | --- |
 | **Runtime Setup** | Zero local install (browser) | Node.js + React + Chromium + FFmpeg | Node.js + TypeScript + Vite + FFmpeg |
 | **Auth / Free Tier** | No login / no card for templates, 0-cr Quick Edit, and MCP keyframe previews (`3/hr` IP) | MIT OSS (paid company license applies at scale) | MIT OSS |
-| **Output Formats** | `1080p 30/60fps MP4` (`16:9`/`9:16`/`4:5`/`1:1`) + **Transparent WebM (VP9 Alpha)** | MP4 / WebM / ProRes via CLI/Lambda | MP4 / PNG sequence via UI |
-| **Edit Iteration** | `0 credits` local Quick Edit (copy, hex, CSV, speed `0.75x–1.5x`, Alpha toggle) | Edit TSX + re-render | Edit TS + re-render |
+| **Output Formats** | `4K & 1080p 30/60fps MP4` (`16:9`/`9:16`/`4:5`/`1:1`) + **Transparent WebM (VP9 Alpha)** | MP4 / WebM / ProRes via CLI/Lambda | MP4 / PNG sequence via UI |
+| **Edit Iteration** | `0 credits` local Quick Edit & **Remix Free (`0 cr`)** (copy, hex, CSV, speed `0.75x–1.5x`, Alpha toggle) | Edit TSX + re-render | Edit TS + re-render |
 | **MCP Endpoint** | Built-in public `https://mcp.nene.video/mcp` (5 read-only tools) | Bring your own wrapper | None built-in |
 | **Paid Rendering** | One-time non-expiring credit packs (`$9.90` / 150 cr, `$49.90` / 1,000 cr, `$99.00` / 2,020 cr); optional `$19.90/mo` Pro (380 cr/mo) | Self-hosted compute or Lambda | Local CPU/GPU |
 | **Failure / Recovery** | 100% auto-refund on failed runs; Stripe email restore on `/account` | Git + local retry | Git + local retry |
