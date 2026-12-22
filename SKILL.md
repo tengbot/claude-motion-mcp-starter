@@ -146,7 +146,7 @@ For browser-based editing before rendering, use **0-credit Quick Edit** inside [
   - `$99.00` Pro Pack — `2,020 cr`
   - Optional subscription: `$19.90/mo` Pro (`380 cr/mo`)
 - **Failure & refund policy**: Failed server renders auto-refund `100%` of credits; unused packs qualify for a 7-day cash refund (`<=10%` spent via `support@nene.video`).
-- Browser code-motion generation supports Claude Opus 5.5 (`19 cr`) and Gemini 4 Neon (`9 cr`) with no Team plan required.
+- Browser code-motion generation supports Claude Opus 5.6 (`19 cr`) and Gemini 4 Neon (`9 cr`) with no Team plan required.
 
 ## Honest Limitations
 

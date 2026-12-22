@@ -35,7 +35,7 @@ Ready-to-use MIT starter kit for connecting **Claude Desktop**, **Claude Code**,
 
 ## Verified Entry Points
 
-- [Claude Motion — 60fps Code Motion Graphics Maker, No Login, No Sub](https://nene.video/claude-motion) — Browser 60fps code-motion studio with **4K / 1080p MP4**, **VP9 Alpha WebM**, and **Remix Free (`0 cr`)** — no Team plan required.
+- [Claude Motion — 60fps Code Motion Graphics Maker, No Login, No Sub](https://nene.video/claude-motion) — Browser 60fps code-motion studio powered by **Claude Opus 5.6** with **4K / 1080p MP4**, **VP9 Alpha WebM**, and **Remix Free (`0 cr`)** — no Team plan required.
 - [Remotion + Claude online browser alternative](https://nene.video/remotion-claude-alternative) — Skip Node repos, Chromium installs, and FFmpeg flags.
 - [UI animation generator for app screenshots](https://nene.video/ui-animation-generator) — Animate up to 4 local PNG/JPG/WebP screenshots without uploading them.
 - [Can Claude make videos? Remote MCP setup guide](https://nene.video/can-claude-make-videos) — Full setup guide and copy-ready snippets.
