@@ -64,3 +64,5 @@ Ready-to-use MIT starter kit for connecting **Claude Desktop**, **Claude Code**,
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+Listed on [Open Source Alternative](https://opensourcealternative.dev/)
