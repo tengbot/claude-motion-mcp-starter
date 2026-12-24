@@ -52,13 +52,13 @@ Ready-to-use MIT starter kit for connecting **Claude Desktop**, **Claude Code**,
 | **Output Formats** | `4K & 1080p 30/60fps MP4` (`16:9`/`9:16`/`4:5`/`1:1`) + **Transparent WebM (VP9 Alpha)** | MP4 / WebM / ProRes via CLI/Lambda | MP4 / PNG sequence via UI |
 | **Edit Iteration** | `0 credits` local Quick Edit & **Remix Free (`0 cr`)** (copy, hex, CSV, speed `0.75x–1.5x`, Alpha toggle) | Edit TSX + re-render | Edit TS + re-render |
 | **MCP Endpoint** | Built-in public `https://mcp.nene.video/mcp` (5 read-only tools) | Bring your own wrapper | None built-in |
-| **Paid Rendering** | One-time non-expiring credit packs (`$9.90` / 150 cr, `$49.90` / 1,000 cr, `$99.00` / 2,020 cr); optional `$19.90/mo` Pro (380 cr/mo) | Self-hosted compute or Lambda | Local CPU/GPU |
+| **Paid Rendering** | 100% one-time non-expiring credit packs (`$9.90` / 150 cr, `$49.90` / 1,000 cr, `$99.00` / 2,020 cr) — zero subscriptions, zero auto-renewals | Self-hosted compute or Lambda | Local CPU/GPU |
 | **Failure / Recovery** | 100% auto-refund on failed runs; Stripe email restore on `/account` | Git + local retry | Git + local retry |
 
-## Live Pricing Note (Verified `2026-12-21`)
+## Live Pricing Note (Verified `2026-12-24`)
 
-- Free browser preview, 0-credit local Quick Edit, and free MCP keyframe preview (`3/hr` per IP) require **no login, no card, and no subscription**.
-- Commercial watermark-free credit packs are one-time and **never expire** (`$9.90` Starter `150 cr`, `$49.90` Creator `1,000 cr`, `$99.00` Pro Pack `2,020 cr`), with optional `$19.90/mo` Pro (`380 cr/mo`).
+- Free browser preview (`1/day` watermarked `720p` draft), unlimited 0-credit local Quick Edit, and free MCP keyframe preview (`3/hr` per IP) require **no login, no card, and no subscription**.
+- Commercial watermark-free credit packs are **100% one-time buyouts** and **never expire** (`$9.90` Starter `150 cr`, `$49.90` Creator `1,000 cr`, `$99.00` Pro Pack `2,020 cr`). **Zero subscriptions, zero auto-renewals.**
 - Failed server runs auto-refund `100%` of credits; unused packs support a 7-day cash refund (`<=10%` spent via `support@nene.video`).
 
 ## License
