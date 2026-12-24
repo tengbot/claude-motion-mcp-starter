@@ -137,14 +137,13 @@ Restart or reload MCP servers in the client after updating JSON configs.
 
 For browser-based editing before rendering, use **0-credit Quick Edit** inside [https://nene.video/claude-motion](https://nene.video/claude-motion) to modify headline copy, hex palette, CSV chart data, playback speed (`0.75x–1.5x`), and the Alpha transparency toggle directly in the browser with **zero credit cost**.
 
-## Pricing & Access Model (Verified `2026-12-21`)
+## Pricing & Access Model (Verified `2026-12-24`)
 
-- **No Login · No Card · No Sub** for templates, free browser previews, **0-credit Quick Edit**, and read-only remote MCP planning/snippets (`generate_free_preview_image` rate-limited to `3/hr` per IP).
-- **One-time non-expiring credit packs** for commercial watermark-free renders:
+- **No Login · No Card · No Sub** for templates, free `720p` watermarked browser preview (`1/day`), **0-credit Quick Edit**, and read-only remote MCP planning/snippets (`generate_free_preview_image` rate-limited to `3/hr` per IP).
+- **100% one-time non-expiring credit packs** (zero subscriptions, zero auto-renewals) for commercial watermark-free renders:
   - `$9.90` Starter — `150 cr`
   - `$49.90` Creator — `1,000 cr`
   - `$99.00` Pro Pack — `2,020 cr`
-  - Optional subscription: `$19.90/mo` Pro (`380 cr/mo`)
 - **Failure & refund policy**: Failed server renders auto-refund `100%` of credits; unused packs qualify for a 7-day cash refund (`<=10%` spent via `support@nene.video`).
 - Browser code-motion generation supports Claude Opus (`19 cr`) and Gemini 4 Neon (`9 cr`) with no Team plan required.
 
